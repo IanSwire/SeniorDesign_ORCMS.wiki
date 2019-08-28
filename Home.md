@@ -4,7 +4,7 @@
 |msilaghi@fit.edu|iswire2016@my.fit.edu|ctaaffe2016@my.fit.edu|
 
 ## Phase 1
-|Plan|[Milestone 1.1]|Milestone 1.2|Milestone 1.3|
+|Plan|[Milestone 1.1]|[Milestone 1.2]|[Milestone 1.3]|
 |:---:|:---:|:---:|:---:|
 |[Plan](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/ORCMS_Phase1_ProjectPlan_Draft1.pdf)|Requirement|Presentation|Presentation|
 |Presentation|Design|Progress Evaluation|Progress Evaluation|
@@ -13,7 +13,7 @@
 ||Progress Evaluation|||
 
 ## Phase 2
-|Plan|Milestone 2.1|Milestone 2.2|Milestone 2.3|
+|Plan|[Milestone 2.1]|[Milestone 2.2]|[Milestone 2.3]|
 |:---:|:---:|:---:|:---:|
 |Plan|Presentation|Poster|User Manual|
 |Presentation|Progress Evaluation|e-book page|Demo Video|
@@ -23,8 +23,8 @@
 
 [Marius Silaghi, PhD]: https://cs.fit.edu/~msilaghi/
 [Milestone 1.1]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/1
-https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
-https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
-https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
-https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
-https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
+[Milestone 1.2]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
+[Milestone 1.3]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/3
+[Milestone 2.1]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/4
+[Milestone 2.2]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/5
+[Milestone 2.3]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/6
