@@ -6,7 +6,7 @@
 ## Phase 1
 |Plan|Milestone 1|Milestone 2|Milestone 3|
 |:---:|:---:|:---:|:---:|
-|Plan|Requirement|Presentation|Presentation|
+|[Plan](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/ORCMS_Phase1_ProjectPlan_Draft1.pdf)|Requirement|Presentation|Presentation|
 |Presentation|Design|Progress Evaluation|Progress Evaluation|
 ||Test|||
 ||Presentation|||
