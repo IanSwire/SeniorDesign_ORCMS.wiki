@@ -1,0 +1,1 @@
+All rights and intellectual property are owned by Florida Tech, Dr. Marius Silaghi, Charles Taaffe and Ian Swire. The software is free use and we do not guarantee the safety and security of the software. All risks of using the software is assumed by the user. 
