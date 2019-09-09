@@ -7,7 +7,8 @@
 |Plan|[Milestone 1.1]|[Milestone 1.2]|[Milestone 1.3]|
 |:---:|:---:|:---:|:---:|
 |[Plan](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Senior%20Design%20Project%20Plan_%20ORCMS.pdf)|Requirement|Presentation|Presentation|
-|Presentation|Design|Progress Evaluation|Progress Evaluation|
+|[Presentation]
+(https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Senior%20design_%20ORCMS_Presentation.pdf)|Design|Progress Evaluation|Progress Evaluation|
 ||Test|||
 ||Presentation|||
 ||Progress Evaluation|||
