@@ -4,7 +4,7 @@
 |msilaghi@fit.edu|iswire2016@my.fit.edu|ctaaffe2016@my.fit.edu|
 
 ## Phase 1
-|Plan|[Milestone 1.1 9/30]|[Milestone 1.2 10/28]|[Milestone 1.3 11/25]|
+|Plan|[Milestone 1.1] 9/30|[Milestone 1.2] 10/28|[Milestone 1.3] 11/25|
 |:---:|:---:|:---:|:---:|
 |[Plan](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Senior%20Design%20Project%20Plan_%20ORCMS.pdf)|Requirement|Presentation|Presentation|
 |[Presentation](https://docs.google.com/presentation/d/1uKfp81xpw5FRpY4iN54UhjL2KIhQ1ouRl0HVN5QJbp4/edit?usp=sharing)|Design|Progress Evaluation|Progress Evaluation|
