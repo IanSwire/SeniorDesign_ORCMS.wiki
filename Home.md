@@ -11,6 +11,7 @@
 ||[Test](https://docs.google.com/document/d/1HY2GG3qCSdue_T0Tewe5L5G-LOhExAMmJKwQJuPTo2Q/edit?usp=sharing)|||
 ||[Presentation](https://docs.google.com/presentation/d/1CnJaClBMC-mYKeiZqJjdSZORuQgS0GU0WWseMHPweIk/edit?usp=sharing)|||
 ||Progress Evaluation|||
+||[Hello World Demo Video](https://youtu.be/Ns96UfFDPYE)|||
 
 ## Phase 2
 |Plan|[Milestone 2.1]|[Milestone 2.2]|[Milestone 2.3]|
