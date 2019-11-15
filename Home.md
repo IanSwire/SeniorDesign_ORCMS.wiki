@@ -1,5 +1,5 @@
 # Open Review Conference Management Software
-|[Marius Silaghi, PhD]|Ian Swire|Charles Taaffe|
+|[Marius Silaghi, PhD]|[Ian Swire]|Charles Taaffe|
 |:---:|:---:|:---:|
 |msilaghi@fit.edu|iswire2016@my.fit.edu|ctaaffe2016@my.fit.edu|
 
@@ -23,6 +23,7 @@
 
 
 [Marius Silaghi, PhD]: https://cs.fit.edu/~msilaghi/
+[Ian Swire]: www.ianswire.com/
 [Milestone 1.1]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/1
 [Milestone 1.2]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
 [Milestone 1.3]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/3
