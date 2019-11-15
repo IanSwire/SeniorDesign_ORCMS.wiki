@@ -23,7 +23,7 @@
 
 
 [Marius Silaghi, PhD]: https://cs.fit.edu/~msilaghi/
-[Ian Swire]: www.ianswire.com/
+[Ian Swire]: https://www.ianswire.com/
 [Milestone 1.1]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/1
 [Milestone 1.2]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
 [Milestone 1.3]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/3
