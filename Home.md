@@ -14,7 +14,7 @@
 ||[Hello World Demo Video](https://youtu.be/Ns96UfFDPYE)|||
 
 ## Phase 2
-|Plan|[Milestone 2.1]|[Milestone 2.2]|[Milestone 2.3]|
+|Plan|[Milestone 4]|[Milestone 5]|[Milestone 6]|
 |:---:|:---:|:---:|:---:|
 |Plan|Presentation|Poster|User Manual|
 |Presentation|Progress Evaluation|e-book page|Demo Video|
@@ -27,6 +27,6 @@
 [Milestone 1.1]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/1
 [Milestone 1.2]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/2
 [Milestone 1.3]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/3
-[Milestone 2.1]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/4
-[Milestone 2.2]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/5
-[Milestone 2.3]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/6
+[Milestone 4]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/4
+[Milestone 5]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/5
+[Milestone 6]: https://github.com/IanSwire/SeniorDesign_ORCMS/projects/6
