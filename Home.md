@@ -6,8 +6,8 @@
 ## Phase 1
 |Plan|[Milestone 1.1] 9/30|[Milestone 1.2] 10/28|[Milestone 1.3] 11/25|
 |:---:|:---:|:---:|:---:|
-|[Plan](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Senior%20Design%20Project%20Plan_%20ORCMS.pdf)|[Requirement](https://docs.google.com/document/d/13460tUx1TdlkGf8pYLk1K4xgESEB-93uoKuYG7xmf3I/edit?usp=sharing)|[Presentation](https://docs.google.com/presentation/d/1jo5sD9Fcu0IFIFuuKfruYjqRY1SGAkmlMQkQEH1N2VI/edit?usp=sharing)|Presentation|
-|[Presentation](https://docs.google.com/presentation/d/1uKfp81xpw5FRpY4iN54UhjL2KIhQ1ouRl0HVN5QJbp4/edit?usp=sharing)|[Design](https://docs.google.com/document/d/1-hmMV-yhfEATw1cwFcECEg44eVvJAruhxxHRZUx3Ow4/edit?usp=sharing)|[Progress Evaluation](https://docs.google.com/document/d/1vfYlDNWSqMEquI-F1YEl2_6_RY-zMnHeqw0Xqku0TdM/edit?usp=sharing)|Progress Evaluation|
+|[Plan](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Senior%20Design%20Project%20Plan_%20ORCMS.pdf)|[Requirement](https://docs.google.com/document/d/13460tUx1TdlkGf8pYLk1K4xgESEB-93uoKuYG7xmf3I/edit?usp=sharing)|[Presentation](https://docs.google.com/presentation/d/1jo5sD9Fcu0IFIFuuKfruYjqRY1SGAkmlMQkQEH1N2VI/edit?usp=sharing)|[Presentation](https://docs.google.com/presentation/d/1kY__IP8SiyhWixEgr7TINoOU0rh30LYCkg4ZfuWCkrk/edit?usp=sharing)|
+|[Presentation](https://docs.google.com/presentation/d/1uKfp81xpw5FRpY4iN54UhjL2KIhQ1ouRl0HVN5QJbp4/edit?usp=sharing)|[Design](https://docs.google.com/document/d/1-hmMV-yhfEATw1cwFcECEg44eVvJAruhxxHRZUx3Ow4/edit?usp=sharing)|[Progress Evaluation](https://docs.google.com/document/d/1vfYlDNWSqMEquI-F1YEl2_6_RY-zMnHeqw0Xqku0TdM/edit?usp=sharing)|[Progress Evaluation](https://docs.google.com/document/d/1Z8aeVs-kwIMxLUSPqrwEkJhfv4CXVnkwUkP3FTJrAxU/edit?usp=sharing)|
 ||[Test](https://docs.google.com/document/d/1HY2GG3qCSdue_T0Tewe5L5G-LOhExAMmJKwQJuPTo2Q/edit?usp=sharing)||[Demo](https://youtu.be/-Yf3tPF6O3s)|
 ||[Presentation](https://docs.google.com/presentation/d/1CnJaClBMC-mYKeiZqJjdSZORuQgS0GU0WWseMHPweIk/edit?usp=sharing)|||
 ||[Progress Evaluation](https://docs.google.com/document/d/1OGljfzB4J-qFUW9Nwu6KXr63RhLzYAKYreeTjbRTzsM/edit?usp=sharing)|||
