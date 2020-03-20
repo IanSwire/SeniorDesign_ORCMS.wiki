@@ -14,7 +14,7 @@
 ||[Hello World Demo Video](https://youtu.be/Ns96UfFDPYE)|||
 
 ## Phase 2
-|Plan|[Milestone 4] 02/17|[Milestone 5] 03/23|[Milestone 6] 04/24|
+|Plan|[Milestone 4] 02/17|[Milestone 5] 03/30|[Milestone 6] 04/24|
 |:---:|:---:|:---:|:---:|
 |[Plan](https://docs.google.com/document/d/1VMk13J28YYGadLmgVDM3Mqfex8JbWS1lbmmOOybsxBo/edit?usp=sharing)|[Presentation](https://docs.google.com/presentation/d/15FmHo3RSRSkqxyvX0fBPWDrKoIFVYsTUrr8_259Zu8I/edit?usp=sharing)|Poster|User Manual|
 |[Presentation](https://docs.google.com/presentation/d/13le-cBQUuLzK-PWNVccS79oMVmAzIbRTPg0SWHxzL1E/edit?usp=sharing)|[Progress Evaluation](https://docs.google.com/document/d/1Ndq8i6JbsR6CWOBqS6nW8urFTEhEboLRhPyUTd4r-KY/edit?usp=sharing)|e-book page|Demo Video|
