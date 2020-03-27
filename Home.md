@@ -18,8 +18,8 @@
 |:---:|:---:|:---:|:---:|
 |[Plan](https://docs.google.com/document/d/1VMk13J28YYGadLmgVDM3Mqfex8JbWS1lbmmOOybsxBo/edit?usp=sharing)|[Presentation](https://docs.google.com/presentation/d/15FmHo3RSRSkqxyvX0fBPWDrKoIFVYsTUrr8_259Zu8I/edit?usp=sharing)|Poster|User Manual|
 |[Presentation](https://docs.google.com/presentation/d/13le-cBQUuLzK-PWNVccS79oMVmAzIbRTPg0SWHxzL1E/edit?usp=sharing)|[Progress Evaluation](https://docs.google.com/document/d/1Ndq8i6JbsR6CWOBqS6nW8urFTEhEboLRhPyUTd4r-KY/edit?usp=sharing)|e-book page|Demo Video|
-|||Presentation|Presentation|
-|||Progress Evaluation|Progress Evaluation|
+|||[Presentation](https://docs.google.com/presentation/d/1L53f4qGp4ZluaGV6GC3vYwTRVg4-99C9Y3QG3qOTTqI/edit?usp=sharing)|Presentation|
+|||[Progress Evaluation](https://docs.google.com/document/d/1ht0ugBBxK_WrDtUtN781kTqUtIFQHqNmdlKi-v9jXa0/edit?usp=sharing)|Progress Evaluation|
 
 
 [Marius Silaghi, PhD]: https://cs.fit.edu/~msilaghi/
