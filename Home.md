@@ -4,7 +4,7 @@
 |msilaghi@fit.edu|iswire2016@my.fit.edu|ctaaffe2016@my.fit.edu|
 
 ## Submission Materials
-|[Poster](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Showcase2020_POSTER_SE_OPENREVIEWCONFERENCEMANAGEMENTSYSTEM.pdf)|[E-book](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Showcase2020_Ebook_SE_ORCMS.pdf)|[Video]()|
+|[Poster](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Showcase2020_POSTER_SE_OPENREVIEWCONFERENCEMANAGEMENTSYSTEM.pdf)|[E-book](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Showcase2020_Ebook_SE_ORCMS.pdf)|[Video](https://youtu.be/2bYdEt3d78A)|
 |:---:|:---:|:---:|
 
 
