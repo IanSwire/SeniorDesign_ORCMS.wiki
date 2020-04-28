@@ -7,6 +7,7 @@
 |[Poster](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Showcase2020_POSTER_SE_OPENREVIEWCONFERENCEMANAGEMENTSYSTEM.pdf)|[E-book](https://github.com/IanSwire/SeniorDesign_ORCMS/blob/master/Showcase2020_Ebook_SE_ORCMS.pdf)|[Video]()|
 |:---:|:---:|:---:|
 
+
 ## Phase 1
 |Plan|[Milestone 1.1] 9/30|[Milestone 1.2] 10/28|[Milestone 1.3] 11/25|
 |:---:|:---:|:---:|:---:|
